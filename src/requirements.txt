@@ -1,0 +1,29 @@
+# Task Management System - Workshop Dependencies
+# Start with minimal dependencies and add more as you progress through phases
+
+# Phase 9: Testing framework (uncomment when you reach Phase 9)
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
+# pytest-html>=3.0.0
+
+# Phase 9: Advanced testing (uncomment when needed)
+# pytest-benchmark>=4.0.0
+# hypothesis>=6.0.0
+
+# Phase 10: Documentation (uncomment when you reach Phase 10)
+# sphinx>=5.0.0
+# sphinx-rtd-theme>=1.0.0
+
+# Development tools (optional - uncomment if you want to use them)
+# black>=22.0.0
+# flake8>=5.0.0
+# mypy>=1.0.0
+
+# Phase 11: Advanced features (uncomment as needed in Phase 11)
+# matplotlib>=3.5.0  # For analytics dashboards
+# plotly>=5.0.0      # For interactive visualizations
+# scikit-learn>=1.1.0 # For ML recommendations
+# websockets>=10.0   # For real-time collaboration
+
+# TODO: Add your dependencies here as you build features
+# GitHub Copilot can help suggest appropriate packages for your needs

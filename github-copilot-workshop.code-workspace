@@ -1,0 +1,91 @@
+{
+    "folders": [
+        {
+            "name": "Task Manager Source",
+            "path": "./src"
+        },
+        {
+            "name": "Workshop Phases",
+            "path": "./phases"
+        }
+    ],
+    "settings": {
+        "python.defaultInterpreterPath": "./src/venv/Scripts/python.exe",
+        "python.terminal.activateEnvironment": true,
+        "files.exclude": {
+            "**/__pycache__": true,
+            "**/*.pyc": true,
+            "**/venv": false
+        },
+        "github.copilot.enable": {
+            "*": true,
+            "yaml": true,
+            "plaintext": true,
+            "markdown": true
+        },
+        "editor.suggest.showSnippets": true,
+        "editor.tabCompletion": "on",
+        "editor.wordBasedSuggestions": "off"
+    },
+    "extensions": {
+        "recommendations": [
+            "github.copilot",
+            "github.copilot-chat",
+            "ms-python.python",
+            "ms-python.vscode-pylance"
+        ]
+    },
+    "tasks": {
+        "version": "2.0.0",
+        "tasks": [
+            {
+                "label": "Run Main Application",
+                "type": "shell",
+                "command": "python",
+                "args": ["main.py"],
+                "group": "build",
+                "presentation": {
+                    "echo": true,
+                    "reveal": "always",
+                    "focus": false,
+                    "panel": "shared"
+                },
+                "options": {
+                    "cwd": "${workspaceFolder}/src"
+                }
+            },
+            {
+                "label": "Run Tests",
+                "type": "shell",
+                "command": "python",
+                "args": ["-m", "pytest", "tests/", "-v"],
+                "group": "test",
+                "presentation": {
+                    "echo": true,
+                    "reveal": "always",
+                    "focus": false,
+                    "panel": "shared"
+                },
+                "options": {
+                    "cwd": "${workspaceFolder}/src"
+                }
+            },
+            {
+                "label": "Setup Workshop Environment",
+                "type": "shell",
+                "command": "python",
+                "args": ["setup.py"],
+                "group": "build",
+                "presentation": {
+                    "echo": true,
+                    "reveal": "always",
+                    "focus": false,
+                    "panel": "shared"
+                },
+                "options": {
+                    "cwd": "${workspaceFolder}/src"
+                }
+            }
+        ]
+    }
+}
