@@ -1,4 +1,7 @@
 # Phase 4: ⚙️ Slash Commands - Quick Actions & Templates
+[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 3](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%203-lightgrey?style=flat-square)](phase03-inline-chat.md) **💡 Pro Tip**: Be explicit in your `/new` or `/tests` slash commands — include filenames, required methods, and any validation rules you expect. This produces higher-quality generated code.
+
+[![➡️ Next: Phase 5 - Code Brushes](https://img.shields.io/badge/➡️-Next%3A%20Phase%205%20Code%20Brushes-green?style=flat-square)](phase05-code-brushes.md)
 
 ## 🎯 Objective
 Master GitHub Copilot's Slash Commands to quickly generate service layer code, interfaces, and boilerplate patterns with minimal typing.
@@ -255,7 +258,7 @@ In **Phase 5: Code Brushes**, you'll learn to:
 - Optimize performance bottlenecks
 - Improve code quality systematically
 
-**Continue to:** [📖 Phase 5: Code Brushes](phase5-code-brushes.md)
+**Continue to:** [📖 Phase 5: Code Brushes](phase05-code-brushes.md)
 
 ---
 

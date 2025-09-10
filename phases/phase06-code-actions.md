@@ -1,4 +1,7 @@
 # Phase 6: 💡 Code Actions - Smart Fixes & Suggestions
+[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 5](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%205-lightgrey?style=flat-square)](phase05-code-brushes.md) **💡 Pro Tip**: Use quick-fix lightbulb suggestions to bootstrap robust error handling, but always review the suggested exception types and recovery strategies.
+
+[![➡️ Next: Phase 7 - Editor Completions](https://img.shields.io/badge/➡️-Next%3A%20Phase%207%20Editor%20Completions-green?style=flat-square)](phase07-editor-completions.md)
 
 ## 🎯 Objective
 Master GitHub Copilot's Code Actions to implement smart fixes, handle edge cases, and apply automated improvements to make your code more robust and maintainable.
@@ -319,7 +322,7 @@ In **Phase 7: Editor Completions**, you'll learn to:
 - Generate complex algorithms
 - Create full API implementations
 
-**Continue to:** [📖 Phase 7: Editor Completions](phase7-editor-completions.md)
+**Continue to:** [📖 Phase 7: Editor Completions](phase07-editor-completions.md)
 
 ---
 

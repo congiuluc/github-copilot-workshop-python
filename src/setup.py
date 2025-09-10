@@ -39,7 +39,7 @@ def main():
     print("   1. Ensure VS Code is open with GitHub Copilot active")
     print("   2. Create and activate a virtual environment")
     print("   3. Install dependencies: pip install -r requirements.txt")
-    print("   4. Open ../phases/phase1-code-completions.md")
+    print("   4. Open ../phases/phase01-code-completions.md")
     print("   5. Start building with Copilot!")
     
     return 0

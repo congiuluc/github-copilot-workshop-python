@@ -1,4 +1,7 @@
 # Phase 5: 🎨 Code Brushes - Selection-Based Improvements
+[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 4](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%204-lightgrey?style=flat-square)](phase04-slash-commands.md) **💡 Pro Tip**: Select the smallest logical unit of code that expresses the intent you want to change; Code Brushes work best on focused selections.
+
+[![➡️ Next: Phase 6 - Code Actions](https://img.shields.io/badge/➡️-Next%3A%20Phase%206%20Code%20Actions-green?style=flat-square)](phase06-code-actions.md)
 
 ## 🎯 Objective
 Master Code Brushes to apply targeted improvements to selected code sections, refactor efficiently, and optimize your Task Management System.
@@ -245,7 +248,7 @@ In **Phase 6: Code Actions**, you'll learn to:
 - Handle edge cases systematically
 - Apply IDE-driven enhancements
 
-**Continue to:** [📖 Phase 6: Code Actions](phase6-code-actions.md)
+**Continue to:** [📖 Phase 6: Code Actions](phase06-code-actions.md)
 
 ---
 

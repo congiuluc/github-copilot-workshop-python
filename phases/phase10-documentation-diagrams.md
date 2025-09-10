@@ -1,4 +1,7 @@
 # Phase 10: 📚 Documentation & Diagrams - Auto-generated Docs & Mermaid
+[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 9](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%209-lightgrey?style=flat-square)](phase09-advanced-testing.md) **💡 Pro Tip**: Use Mermaid diagrams to quickly visualize architecture — ask Copilot to generate diagrams from your code comments or module structure.
+
+[![➡️ Next: Phase 11 - Agent Mode](https://img.shields.io/badge/➡️-Next%3A%20Phase%2011%20Agent%20Mode-green?style=flat-square)](phase11-agent-mode.md)
 
 ## 🎯 Objective
 Master GitHub Copilot's documentation capabilities to generate comprehensive API docs, create architectural diagrams with Mermaid, build user guides, and automate documentation workflows.

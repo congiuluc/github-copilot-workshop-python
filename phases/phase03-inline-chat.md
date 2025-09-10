@@ -1,4 +1,7 @@
 # Phase 3: ⚡ Inline Chat - Context-Aware Code Enhancement
+[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 2](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%202-lightgrey?style=flat-square)](phase02-copilot-chat.md) **💡 Pro Tip**: Use Inline Chat on small, focused selections to iteratively improve code in-context. Ask for validation, tests, and docstrings to be added.
+
+[![➡️ Next: Phase 4 - Slash Commands](https://img.shields.io/badge/➡️-Next%3A%20Phase%204%20Slash%20Commands-green?style=flat-square)](phase04-slash-commands.md)
 
 ## 🎯 Objective
 Master Inline Chat to enhance your models with validation logic, error handling, and additional functionality while staying in your coding flow.
@@ -252,7 +255,7 @@ In **Phase 4: Slash Commands**, you'll learn to:
 - Create templates and patterns
 - Speed up development workflow
 
-**Continue to:** [📖 Phase 4: Slash Commands](phase4-slash-commands.md)
+**Continue to:** [📖 Phase 4: Slash Commands](phase04-slash-commands.md)
 
 ---
 

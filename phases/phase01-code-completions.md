@@ -1,4 +1,7 @@
 # Phase 1: 🔤 Code Completions - Building Core Models
+[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Workshop Home](https://img.shields.io/badge/⬅️-Previous%3A%20Workshop%20Home-lightgrey?style=flat-square)](../README.md) **💡 Pro Tip**: Write descriptive comments and function signatures to get better Code Completion suggestions. Use Tab to accept suggestions and Escape to dismiss.
+
+[![➡️ Next: Phase 2 - Copilot Chat](https://img.shields.io/badge/➡️-Next%3A%20Phase%202%20Copilot%20Chat-green?style=flat-square)](phase02-code.md)
 
 ## 🎯 Objective
 Learn to use GitHub Copilot's basic autocomplete suggestions to create the foundation of our Task Management System with core model classes.
@@ -200,7 +203,7 @@ In **Phase 2: Copilot Chat**, you'll learn to use the interactive AI assistant t
 - Plan new features
 - Debug issues
 
-**Continue to:** [📖 Phase 2: Copilot Chat](phase2-copilot-chat.md)
+**Continue to:** [📖 Phase 2: Copilot Chat](phase02-copilot-chat.md)
 
 ---
 

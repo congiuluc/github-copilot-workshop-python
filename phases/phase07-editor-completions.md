@@ -1,4 +1,7 @@
 # Phase 7: 🧠 Editor Completions - Advanced Multi-line Suggestions
+[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 6](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%206-lightgrey?style=flat-square)](phase06-code-actions.md) **💡 Pro Tip**: Provide rich function signatures and descriptive comments to let Editor Completions generate complete, high-quality implementations.
+
+[![➡️ Next: Phase 8 - AI Commit Messages](https://img.shields.io/badge/➡️-Next%3A%20Phase%208%20AI%20Commit%20Messages-green?style=flat-square)](phase08-ai-commit-messages.md)
 
 ## 🎯 Objective
 Master GitHub Copilot's advanced Editor Completions to build complete features, generate complex algorithms, and create full API implementations with multi-line intelligent suggestions.
@@ -406,7 +409,7 @@ In **Phase 8: AI Commit Messages**, you'll learn to:
 - Track development progress effectively
 - Maintain clean Git history
 
-**Continue to:** [📖 Phase 8: AI Commit Messages](phase8-ai-commit-messages.md)
+**Continue to:** [📖 Phase 8: AI Commit Messages](phase08-ai-commit-messages.md)
 
 ---
 

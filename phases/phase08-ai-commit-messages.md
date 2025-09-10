@@ -1,4 +1,7 @@
 # Phase 8: 📝 AI Commit Messages - Automated Git Commit Descriptions
+[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 7](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%207-lightgrey?style=flat-square)](phase07-editor-completions.md) **💡 Pro Tip**: Stage logical, atomic changes before generating commit messages — this results in clearer, more actionable commit history.
+
+[![➡️ Next: Phase 9 - Advanced Testing](https://img.shields.io/badge/➡️-Next%3A%20Phase%209%20Advanced%20Testing-green?style=flat-square)](phase09-advanced-testing.md)
 
 ## 🎯 Objective
 Master GitHub Copilot's AI Commit Messages feature to automatically generate meaningful, conventional, and descriptive commit messages that enhance your project's Git history.
@@ -356,7 +359,7 @@ In **Phase 9: Advanced Testing**, you'll learn to:
 - Implement performance and integration tests
 - Build test automation workflows
 
-**Continue to:** [📖 Phase 9: Advanced Testing](phase9-advanced-testing.md)
+**Continue to:** [📖 Phase 9: Advanced Testing](phase09-advanced-testing.md)
 
 ---
 
