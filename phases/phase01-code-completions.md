@@ -1,5 +1,5 @@
 # Phase 1: 🔤 Code Completions - Building Core Models
-[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Workshop Home](https://img.shields.io/badge/⬅️-Previous%3A%20Workshop%20Home-lightgrey?style=flat-square)](../README.md) **💡 Pro Tip**: Write descriptive comments and function signatures to get better Code Completion suggestions. Use Tab to accept suggestions and Escape to dismiss.
+[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Workshop Home](https://img.shields.io/badge/⬅️-Previous%3A%20Workshop%20Home-lightgrey?style=flat-square)](../README.md)
 
 [![➡️ Next: Phase 2 - Copilot Chat](https://img.shields.io/badge/➡️-Next%3A%20Phase%202%20Copilot%20Chat-green?style=flat-square)](phase02-code.md)
 
@@ -194,7 +194,8 @@ project = Project("Workshop Project", "GitHub Copilot Workshop")
 project.add_task(task)
 print(f"Project progress: {project.get_progress_percentage()}%")
 ```
-
+ **💡 Pro Tip**: Write descriptive comments and function signatures to get better Code Completion suggestions. Use Tab to accept suggestions and Escape to dismiss.
+ 
 ## 🔄 What's Next?
 
 In **Phase 2: Copilot Chat**, you'll learn to use the interactive AI assistant to:

@@ -1,5 +1,5 @@
 # Phase 9: 🧪 Advanced Testing - Test Generation & Optimization
-[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 8](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%208-lightgrey?style=flat-square)](phase08-ai-commit-messages.md) **💡 Pro Tip**: Ask Copilot to generate tests for edge cases explicitly and include performance and property-based test templates for better coverage.
+[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 8](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%208-lightgrey?style=flat-square)](phase08-ai-commit-messages.md) 
 
 [![➡️ Next: Phase 10 - Documentation & Diagrams](https://img.shields.io/badge/➡️-Next%3A%20Phase%2010%20Documentation%20%26%20Diagrams-green?style=flat-square)](phase10-documentation-diagrams.md)
 
@@ -426,6 +426,8 @@ Track your test quality:
    ```python
    # Ask Copilot: "Create automatic test data cleanup and isolation strategies"
    ```
+
+**💡 Pro Tip**: Ask Copilot to generate tests for edge cases explicitly and include performance and property-based test templates for better coverage.
 
 ## 🔄 What's Next?
 

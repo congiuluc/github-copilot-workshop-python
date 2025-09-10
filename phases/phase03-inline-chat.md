@@ -1,5 +1,5 @@
 # Phase 3: ⚡ Inline Chat - Context-Aware Code Enhancement
-[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 2](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%202-lightgrey?style=flat-square)](phase02-copilot-chat.md) **💡 Pro Tip**: Use Inline Chat on small, focused selections to iteratively improve code in-context. Ask for validation, tests, and docstrings to be added.
+[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 2](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%202-lightgrey?style=flat-square)](phase02-copilot-chat.md) 
 
 [![➡️ Next: Phase 4 - Slash Commands](https://img.shields.io/badge/➡️-Next%3A%20Phase%204%20Slash%20Commands-green?style=flat-square)](phase04-slash-commands.md)
 
@@ -246,6 +246,8 @@ print(f"Analytics: {project.get_task_distribution()}")
 5. **Security Improvements**:
    - Select sensitive code
    - `Ctrl+I`: "Add security validations and sanitization"
+
+**💡 Pro Tip**: Use Inline Chat on small, focused selections to iteratively improve code in-context. Ask for validation, tests, and docstrings to be added.
 
 ## 🔄 What's Next?
 

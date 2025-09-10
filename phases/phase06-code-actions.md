@@ -1,5 +1,5 @@
 # Phase 6: 💡 Code Actions - Smart Fixes & Suggestions
-[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 5](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%205-lightgrey?style=flat-square)](phase05-code-brushes.md) **💡 Pro Tip**: Use quick-fix lightbulb suggestions to bootstrap robust error handling, but always review the suggested exception types and recovery strategies.
+[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 5](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%205-lightgrey?style=flat-square)](phase05-code-review.md)
 
 [![➡️ Next: Phase 7 - Editor Completions](https://img.shields.io/badge/➡️-Next%3A%20Phase%207%20Editor%20Completions-green?style=flat-square)](phase07-editor-completions.md)
 
@@ -314,6 +314,8 @@ class TestCodeActionImprovements(unittest.TestCase):
 - Tracing instrumentation
 - Health monitoring
 
+ **💡 Pro Tip**: Use quick-fix lightbulb suggestions to bootstrap robust error handling, but always review the suggested exception types and recovery strategies.
+ 
 ## 🔄 What's Next?
 
 In **Phase 7: Editor Completions**, you'll learn to:

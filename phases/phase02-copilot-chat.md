@@ -1,5 +1,5 @@
 # 💬 Phase 2: 💬 Copilot Chat - Architecture Design & Code Review
-[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 1](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%201-lightgrey?style=flat-square)](phase01-code-completions.md) **💡 Pro Tip**: The best conversations with Copilot Chat happen when you treat it like a knowledgeable colleague. Don't hesitate to ask "why" and "how" questions, challenge suggestions, and explore alternatives. The more you engage, the better the insights you'll receive!
+[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 1](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%201-lightgrey?style=flat-square)](phase01-code-completions.md) 
 
 [![➡️ Next: Phase 3 - Inline Chat](https://img.shields.io/badge/➡️-Next%3A%20Phase%203%20Inline%20Chat-green?style=flat-square)](phase03-inline-chat.md)
 
@@ -217,6 +217,8 @@ If you encounter issues:
 3. **Ask follow-up questions** - dig deeper into suggestions
 4. **Request examples** - ask for concrete code examples
 5. **Combine with other features** - use Chat to guide your coding
+
+**💡 Pro Tip**: The best conversations with Copilot Chat happen when you treat it like a knowledgeable colleague. Don't hesitate to ask "why" and "how" questions, challenge suggestions, and explore alternatives. The more you engage, the better the insights you'll receive!
 
 ## 🔄 What's Next?
 

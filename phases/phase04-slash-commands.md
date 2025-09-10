@@ -1,7 +1,7 @@
 # Phase 4: ⚙️ Slash Commands - Quick Actions & Templates
-[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 3](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%203-lightgrey?style=flat-square)](phase03-inline-chat.md) **💡 Pro Tip**: Be explicit in your `/new` or `/tests` slash commands — include filenames, required methods, and any validation rules you expect. This produces higher-quality generated code.
+[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 3](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%203-lightgrey?style=flat-square)](phase03-inline-chat.md) 
 
-[![➡️ Next: Phase 5 - Code Brushes](https://img.shields.io/badge/➡️-Next%3A%20Phase%205%20Code%20Brushes-green?style=flat-square)](phase05-code-brushes.md)
+[![➡️ Next: Phase 5 - Code Review](https://img.shields.io/badge/➡️-Next%3A%20Phase%205%20Code%20Review-green?style=flat-square)](phase05-code-review.md)
 
 ## 🎯 Objective
 Master GitHub Copilot's Slash Commands to quickly generate service layer code, interfaces, and boilerplate patterns with minimal typing.
@@ -249,16 +249,17 @@ Save as [file_path]
 - Usage examples
 - Best practices
 ```
+**💡 Pro Tip**: Be explicit in your `/new` or `/tests` slash commands — include filenames, required methods, and any validation rules you expect. This produces higher-quality generated code.
 
 ## 🔄 What's Next?
 
-In **Phase 5: Code Brushes**, you'll learn to:
-- Apply selection-based improvements
-- Refactor existing code efficiently
-- Optimize performance bottlenecks
-- Improve code quality systematically
+In **Phase 5: Code Review**, you'll learn to:
+- Use automated code review and analysis
+- Identify security vulnerabilities and performance issues
+- Apply suggested improvements from Copilot
+- Set up custom review instructions for your project
 
-**Continue to:** [📖 Phase 5: Code Brushes](phase05-code-brushes.md)
+**Continue to:** [📖 Phase 5: Code Review](phase05-code-review.md)
 
 ---
 

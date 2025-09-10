@@ -1,5 +1,5 @@
 # Phase 11: 🤖 Agent Mode - Autonomous Code Generation
-[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 10](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%2010-lightgrey?style=flat-square)](phase10-documentation-diagrams.md) **💡 Pro Tip**: Agent Mode can implement large features autonomously — provide clear, structured requirements and request tests and documentation as part of the implementation.
+[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 10](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%2010-lightgrey?style=flat-square)](phase10-documentation-diagrams.md) 
 
 [![➡️ Next: Back to Workshop Home](https://img.shields.io/badge/➡️-Back%3A%20Workshop%20Home-green?style=flat-square)](../README.md)
 
@@ -490,6 +490,8 @@ Congratulations! You've completed all phases of the GitHub Copilot workshop. You
 - ✅ **Production-ready code** with tests, documentation, and best practices
 - ✅ **Advanced AI-powered features** built with cutting-edge techniques
 - ✅ **Comprehensive understanding** of AI-assisted development
+
+**💡 Pro Tip**: Agent Mode can implement large features autonomously — provide clear, structured requirements and request tests and documentation as part of the implementation.
 
 ### Next Steps:
 

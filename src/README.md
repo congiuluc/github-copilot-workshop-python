@@ -52,7 +52,7 @@ This project is designed to be built progressively through the GitHub Copilot wo
 2. **Phase 2**: Design architecture with Copilot Chat
 3. **Phase 3**: Enhance models with Inline Chat
 4. **Phase 4**: Generate services with Slash Commands
-5. **Phase 5**: Refactor code with Code Brushes
+5. **Phase 5**: Review code quality with GitHub Copilot Code Review
 6. **Phase 6**: Apply fixes with Code Actions
 7. **Phase 7**: Build complete features with Editor Completions
 8. **Phase 8**: Manage version control with AI Commit Messages

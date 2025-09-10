@@ -1,5 +1,5 @@
 # Phase 7: 🧠 Editor Completions - Advanced Multi-line Suggestions
-[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 6](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%206-lightgrey?style=flat-square)](phase06-code-actions.md) **💡 Pro Tip**: Provide rich function signatures and descriptive comments to let Editor Completions generate complete, high-quality implementations.
+[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 6](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%206-lightgrey?style=flat-square)](phase06-code-actions.md) 
 
 [![➡️ Next: Phase 8 - AI Commit Messages](https://img.shields.io/badge/➡️-Next%3A%20Phase%208%20AI%20Commit%20Messages-green?style=flat-square)](phase08-ai-commit-messages.md)
 
@@ -400,6 +400,8 @@ def parse_natural_language_query(self, query: str) -> Dict[str, Any]:
     """
     # Examples help Copilot understand expected behavior
 ```
+
+**💡 Pro Tip**: Provide rich function signatures and descriptive comments to let Editor Completions generate complete, high-quality implementations.
 
 ## 🔄 What's Next?
 

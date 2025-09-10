@@ -1,5 +1,5 @@
 # Phase 8: 📝 AI Commit Messages - Automated Git Commit Descriptions
-[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 7](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%207-lightgrey?style=flat-square)](phase07-editor-completions.md) **💡 Pro Tip**: Stage logical, atomic changes before generating commit messages — this results in clearer, more actionable commit history.
+[![⬅️ Back to Workshop Home](https://img.shields.io/badge/⬅️-Back%20to%20Workshop%20Home-blue?style=flat-square)](../README.md) [![⬅️ Previous: Phase 7](https://img.shields.io/badge/⬅️-Previous%3A%20Phase%207-lightgrey?style=flat-square)](phase07-editor-completions.md) 
 
 [![➡️ Next: Phase 9 - Advanced Testing](https://img.shields.io/badge/➡️-Next%3A%20Phase%209%20Advanced%20Testing-green?style=flat-square)](phase09-advanced-testing.md)
 
@@ -350,6 +350,8 @@ git log --pretty=format: --name-only | sort | uniq -c | sort -rg | head -10
 # Commit frequency
 git log --pretty=format:%ad --date=short | sort | uniq -c
 ```
+
+**💡 Pro Tip**: Stage logical, atomic changes before generating commit messages — this results in clearer, more actionable commit history.
 
 ## 🔄 What's Next?
 
